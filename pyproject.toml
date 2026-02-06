@@ -1,5 +1,5 @@
 [project]
-name = "luma-ai-mcp-server"
+name = "iflow-mcp_bobtista-luma-ai-mcp-server"
 version = "0.1.0"
 description = "MCP server for Luma AI video generation"
 requires-python = ">=3.10"
